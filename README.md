@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Chatbot
 
 Real-time AI chatbot with user accounts, saved chat history, personalization and an admin dashboard.
@@ -78,3 +79,6 @@ Socket event: client emits `message:send {conversationId, content}` with an ack;
 
 - The JWT is kept in `localStorage` for simplicity. For production, consider httpOnly cookies.
 - Replies arrive as a whole message, not token-by-token streaming. That's the natural next upgrade.
+=======
+"# Ai_Chat_Bot" 
+>>>>>>> 9f600387a7c3831d9f671586d9e65bc5ec311b59
